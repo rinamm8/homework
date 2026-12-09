@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>формы</title>
+    <link rel="stylesheet" href="./css/stely.css " />
+  </head>
+  <body>
+    <form>
+      <fieldset class="content">
+        <legend>Ваши личные данные</legend>
+        <label class="blok">
+          Ваше имя
+          <input
+            type="text"
+            name="name"
+            placeholder="имя"
+            autocomplete="given-name"
+            required
+          />
+        </label>
+        <label class="blok">
+          Ваш возраст
+          <input
+            type="number"
+            name="age"
+            inputmode="numeric"
+            placeholder="возраст"
+            required
+          />
+        </label>
+        <label class="blok">
+          Ваш номер телефона
+          <input
+            type="tel"
+            name="phone"
+            inputmode="tel"
+            autocomplete="tel"
+            placeholder="номер телефона"
+            required
+          />
+        </label>
+        <label class="blok">
+          Ваша почта
+          <input
+            type="email"
+            name="email"
+            inputmode="email"
+            placeholder="ваша почта"
+            autocomplete="email"
+            required
+          />
+        </label>
+        <fieldset class="content">
+          <label class="blok">
+            Сообщение
+            <textarea
+              name="message"
+              rows="5"
+              placeholder=" ваше сообщение"
+              required
+            ></textarea>
+          </label>
+          <label>
+            <input type="checkbox" name="agree" value="yes" required />
+            Я принимаю правила
+          </label>
+          <button class="btn">отправить</button>
+        </fieldset>
+      </fieldset>
+    </form>
+  </body>
+</html>
