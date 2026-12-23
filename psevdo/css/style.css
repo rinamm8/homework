@@ -1,0 +1,236 @@
+@font-face {
+  font-family: "Ubuntu";
+  src: url("../fonts/Ubuntu-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  src:
+    local("Ubuntu"),
+    url("../fonts/Ubuntu-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  src:
+    local("Ubuntu"),
+    url("../fonts/Ubuntu-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src:
+    local("Oswald"),
+    url("../fonts/Oswald-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../fonts/Oswald-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+body * {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+.container-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #d3cbd9;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 15px 30px;
+}
+
+.box {
+  max-width: 250px;
+
+  display: flex;
+  flex-direction: column;
+}
+.pp {
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-align: right;
+  text-transform: uppercase;
+  color: #858e8a;
+}
+.phone {
+  font-weight: 500;
+  font-size: 18px;
+  color: #2c332f;
+}
+
+.logo {
+  font-family: Ubuntu, sans-serif;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+.block {
+  max-width: 596px;
+  color: #2c332f;
+  font-family: "Oswald";
+  text-transform: uppercase;
+  line-height: 115%;
+  margin-bottom: 40px;
+  font-weight: 600;
+  margin-top: 80px;
+  font-size: 48px;
+}
+
+.block-2 {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+  font-family: "Oswald";
+}
+
+.pp-1 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+  margin-bottom: 20px;
+}
+
+.pp-2 {
+  margin-bottom: 80px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+}
+
+.decor {
+  position: relative;
+}
+
+.decor-wrapper::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: url("../img/decor.svg") no-repeat;
+  width: 528px;
+  height: 48px;
+}
+
+.decor-1::before {
+  top: 100px;
+  left: -350px;
+}
+
+.decor-2::before {
+    bottom: 136px;
+    right: -350px;
+}
+
+.img {
+  max-width: 100%;
+  margin-bottom: 80px;
+}
+
+.block-h2 {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+  margin-bottom: 40px;
+}
+
+.pp-3 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+  margin-bottom: 20px;
+}
+
+.list {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+  margin-bottom: 80px;
+  padding-left: 14px;
+}
+
+.item {
+  margin-bottom: 12px;
+
+}
+
+
+.item::marker {
+    color: #3596ed;
+    font-size: 22px;
+    
+}
+
+.play-2 {
+    position: relative;
+}
+
+.play {
+    
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    content: "";
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #3596ed;
+    padding: 0;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.img {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.pp-4 {
+  margin-bottom: 120px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+}
